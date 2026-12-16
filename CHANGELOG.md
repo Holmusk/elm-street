@@ -3,6 +3,10 @@
 `elm-street` uses [PVP Versioning][1].
 The changelog is available [on GitHub][2].
 
+## 0.2.2.3 - Dec 16, 2026
+* Relax version bounds on base and aeson, to allow building with GHC 9.14 and aeson 2.3
+* Add GHC 9.14.2 to CI / tested-with, bump GHC 9.12.2 to 9.12.5
+
 ## 0.2.2.2 - Dec 15, 2024
 * Relax version bounds on base, to allow building with GHC 9.10 and 9.12
 
